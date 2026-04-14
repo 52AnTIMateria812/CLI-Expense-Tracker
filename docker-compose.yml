@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  tracker:
+    build: .
+    image: expense-tracker
+    container_name: expense-tracker-app
+    volumes:
+      - .:/app
+    # По умолчанию команда `list` (просмотр расходов)
+    command: ["list"]
